@@ -31,7 +31,7 @@ proxies:
     server: 77.37.65.92
     port: 2095
     cipher: chacha20-ietf-poly1305
-    password: "HQQxztB59hAY06QZO1yYTuLS"
+    password: "HQOxztB59hAY06QZO1yYTulS"
     udp: true
 
   - name: "Ramtin-SS3-PRO"
@@ -39,7 +39,7 @@ proxies:
     server: 77.37.65.92
     port: 8447
     cipher: chacha20-ietf-poly1305
-    password: "INCRAPI4KnQ6LgXdg pJ3r3fW"
+    password: "INCRAPI4KnQ6LgXdgpJ3r3fW"
     udp: true
 
   # =========================
