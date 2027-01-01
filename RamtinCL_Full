@@ -20,26 +20,26 @@ proxies:
 
   - name: "Ramtin-SS-PRO"
     type: ss
-    server: 93.127.223.91
+    server: 77.37.65.92
     port: 2096
     cipher: chacha20-ietf-poly1305
-    password: "Sl47C3KRTgqw7xDEyUcj9e9S"
+    password: "9BC2fMyhEd0hobDDmR3M6fFi"
     udp: true
 
   - name: "Ramtin-SS2-PRO"
     type: ss
-    server: 93.127.223.91
+    server: 77.37.65.92
     port: 2095
     cipher: chacha20-ietf-poly1305
-    password: "2nbEA4aB72K9Al1S13yd5Bey"
+    password: "HQOxztB59hAY06QZO1yYTulS"
     udp: true
 
   - name: "Ramtin-SS3-PRO"
     type: ss
-    server: 93.127.223.91
+    server: 77.37.65.92
     port: 8447
     cipher: chacha20-ietf-poly1305
-    password: "dDGGxu6n0v3tWkVauwUQNDT5"
+    password: "INCRAPI4KnQ6LgXdgpJ3r3fW"
     udp: true
 
   # =========================
@@ -48,48 +48,48 @@ proxies:
 
   - name: "Ramtin-VMESS-PRO"
     type: vmess
-    server: 93.127.223.91
+    server: 77.37.65.92
     port: 8443
-    uuid: c4f593cb-da99-419d-9d72-3de260765960
+    uuid: 9b3986ca-e52d-444a-ba83-4de062219897
     alterId: 0
     cipher: auto
     udp: true
     tls: false
     network: ws
     ws-opts:
-      path: "/c4f593cb-da99-419d-9d72-3de260765960/vmess1"
+      path: "/9b3986ca-e52d-444a-ba83-4de062219897/vmess1"
       headers:
-        Host: 93.127.223.91
+        Host: 77.37.65.92
 
   - name: "Ramtin-VMESS2-PRO"
     type: vmess
-    server: 93.127.223.91
+    server: 77.37.65.92
     port: 2083
-    uuid: 7455e765-857a-4ce4-925d-811d7f4a4bbe
+    uuid: 7a2724c1-1beb-4700-9b2c-d390a26f7819
     alterId: 0
     cipher: auto
     udp: true
     tls: false
     network: ws
     ws-opts:
-      path: "/7455e765-857a-4ce4-925d-811d7f4a4bbe/vmess2"
+      path: "/7a2724c1-1beb-4700-9b2c-d390a26f7819/vmess2"
       headers:
-        Host: 93.127.223.91
+        Host: 77.37.65.92
 
   - name: "Ramtin-VMESS3-PRO"
     type: vmess
-    server: 93.127.223.91
+    server: 77.37.65.92
     port: 8445
-    uuid: 24714dfd-0b10-460c-9439-cac79748b22e
+    uuid: 07375054-7656-4a1e-adec-ce84a8119930
     alterId: 0
     cipher: auto
     udp: true
     tls: false
     network: ws
     ws-opts:
-      path: "/24714dfd-0b10-460c-9439-cac79748b22e/vmess3"
+      path: "/07375054-7656-4a1e-adec-ce84a8119930/vmess3"
       headers:
-        Host: 93.127.223.91
+        Host: 77.37.65.92
 
 # =========================
 # PROXY GROUPS
